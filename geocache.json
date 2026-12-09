@@ -1868,6 +1868,14 @@
 "t": "2026-11-15",
 "v": 3
 },
+"UAB Circle K Lietuva|Lazdijų r. sav.|Lazdijai, Nekrūnų k. 1, 67171": {
+"lat": 54.226786,
+"lng": 23.525354,
+"q": "osm-degaline",
+"src": "pasto-kodas",
+"t": "2026-12-09",
+"v": 4
+},
 "UAB Circle K Lietuva|Lazdijų r. sav.|Nekrūnų k. 1, 67171": {
 "lat": 54.226786,
 "lng": 23.525354,
@@ -1962,6 +1970,14 @@
 "q": "osm-degaline",
 "src": "pasto-kodas",
 "t": "2026-11-15",
+"v": 4
+},
+"UAB Circle K Lietuva|Raseinių r. sav.|Raseiniai, Pikelių k. 1, 60376": {
+"lat": 55.461287,
+"lng": 22.693182,
+"q": "osm-degaline",
+"src": "pasto-kodas",
+"t": "2026-12-09",
 "v": 4
 },
 "UAB Circle K Lietuva|Rokiškio r. sav.|Rokiškis, Respublikos g. 111A, 42135": {
