@@ -1436,6 +1436,14 @@
 "t": "2026-11-15",
 "v": 3
 },
+"UAB Bonsa|Rietavo sav.|Rietavo g. 32 Tverai": {
+"lat": 55.736244,
+"lng": 22.13831,
+"o": 1,
+"q": "adresas",
+"t": "2026-12-11",
+"v": 4
+},
 "UAB Bonsa|Tauragės r. sav.|Taurai, Tilžės pl. 46, 72142": {
 "lat": 55.242386,
 "lng": 22.249679,
@@ -5386,6 +5394,14 @@
 "q": "osm-degaline",
 "src": "gyvenviete",
 "t": "2026-11-15",
+"v": 4
+},
+"UAB Viada LT|Kazlų Rūdos sav.|Ąžuolų Būdos k., 69452": {
+"lat": 54.698111,
+"lng": 23.517356,
+"q": "osm-degaline",
+"src": "zymes",
+"t": "2026-12-11",
 "v": 4
 },
 "UAB Viada LT|Klaipėdos m. sav.|Klaipėda, Liepojos g. 242, 92330": {
